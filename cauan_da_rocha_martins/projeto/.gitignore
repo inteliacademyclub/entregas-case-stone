@@ -1,0 +1,46 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.cache/
+logs/
+workspace/
+output/
+models/
+.web-downloads/
+tests/fixtures/*.mp4
+tests/fixtures/*.jpg
+tests/fixtures/*.wav
+tests/fixtures/mixed/
+.pytest_cache/
+
+# Case de análise de conteúdo (coleta/base): nunca versionar dados, mídia, cache
+dados/
+*.parquet
+*.duckdb
+*.sqlite
+*.mp4
+*.webm
+*.wav
+*.part
+*.jpg
+*.png
+!docs/**/*.png
+!tests/fixtures/*.jpg
+_quarentena_para_apagar/
+
+# assets estáticos do front (servidos pelo Vercel)
+!src/web/logo.png
+!src/web/tutorial.mp4
+!src/web/tutorial.jpg
+
+# sons de meme baixados (direitos de terceiros): nao versionar
+assets/audio_myinstants/
+
+# pacotes baixados por pip download (artefatos locais)
+*.whl
+
+# efeitos sonoros CC0 baixados sob demanda (python -m src.editing.sfx_web garantir ...)
+assets/audio_cc0/sfx/
